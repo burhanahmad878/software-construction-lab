@@ -1,1 +1,61 @@
-This is my first...............
+# Software Construction Lab
+
+Coursework collection covering Python functions, refactoring, validation and tests.
+
+![Language](https://img.shields.io/badge/Project-Python-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
+
+## Features
+
+- Order subtotal, member discounts and shipping.
+- hello exercise.
+- nested gradebook service.
+- unit, HTTP, boundary and property-test examples..
+
+## Architecture
+
+```mermaid
+flowchart TD
+    Exercises --> Orders[Order calculations] --> UnitTests[Root tests]
+    Exercises --> Gradebook[Nested gradebook service] --> ServiceTests[Service tests]
+```
+
+`src/` and `tests/` hold root exercises. `gradebook-service/` contains the separate service and its tests; `tools/check_trailing_slash.py` is a lab utility.
+
+## Getting started
+
+Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
+
+```powershell
+git clone https://github.com/burhanahmad878/software-construction-lab.git
+cd software-construction-lab
+python -m pip install pytest hypothesis
+python -m pytest -q tests
+cd gradebook-service
+python gradebook.py 8000
+```
+
+Use fictional records on a trusted local network; the server has no authentication.
+
+## Verification
+
+**Source snapshot result:** Root tests: 2 passed. Nested service: 35 passed excluding test_properties.py; full collection blocked by missing hypothesis.
+
+To reproduce the relevant check (run from the appropriate source directory):
+
+```text
+python -m pytest -q tests
+cd gradebook-service
+python -m pytest -q
+```
+
+## Limitations and future improvements
+
+Coursework, not a production service. The nested gradebook is related to the standalone repo but differs in source and tests. Tracked __pycache__ files and UTF-16 requirements should be cleaned separately.
+
+## Author
+
+[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+
+## License
+
+No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
