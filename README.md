@@ -66,3 +66,13 @@ No new license is granted by this documentation. Check the repository for existi
 ![Application preview](docs/execution.png)
 
 Actual execution output rendered as a terminal-style image. See [raw output](docs/run-output.txt) for the full transcript.
+
+<!-- project-insights:begin -->
+## Project Insights
+
+![Repository analytics: language distribution and weekly commits](docs/project-insights/dashboard.svg)
+
+Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
+
+[View repository activity](https://github.com/burhanahmad878/software-construction-lab/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/software-construction-lab/actions/workflows/project-insights.yml)
+<!-- project-insights:end -->

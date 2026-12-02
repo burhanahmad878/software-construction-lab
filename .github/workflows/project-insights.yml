@@ -1,0 +1,37 @@
+name: Refresh project insights
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 5 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/project-insights.yml'
+      - '.github/project-insights/generate.py'
+permissions:
+  contents: write
+concurrency:
+  group: project-insights
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository_owner == 'burhanahmad878' && github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Generate real repository analytics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/project-insights/generate.py
+      - name: Publish changed graphic
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/project-insights/dashboard.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh project insights [skip ci]'
+          git push origin HEAD:main
