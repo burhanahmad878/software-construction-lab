@@ -1,6 +1,6 @@
 # Software Construction Lab
 
-Coursework collection covering Python functions, refactoring, validation and tests.
+Python software engineering coursework covering refactoring, business logic, validation and automated testing.
 
 ![Language](https://img.shields.io/badge/Project-Python-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
@@ -26,7 +26,7 @@ flowchart TD
 Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
 
 ```powershell
-git clone https://github.com/burhanahmad878/software-construction-lab.git
+git clone https://github.com/burzy1/software-construction-lab.git
 cd software-construction-lab
 python -m pip install pytest hypothesis
 python -m pytest -q tests
@@ -54,7 +54,7 @@ Coursework, not a production service. The nested gradebook is related to the sta
 
 ## Author
 
-[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+[Burhan Ahmad](https://github.com/burzy1) — Software Engineering student.
 
 ## License
 
@@ -74,5 +74,5 @@ Actual execution output rendered as a terminal-style image. See [raw output](doc
 
 Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
 
-[View repository activity](https://github.com/burhanahmad878/software-construction-lab/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/software-construction-lab/actions/workflows/project-insights.yml)
+[View repository activity](https://github.com/burzy1/software-construction-lab/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/software-construction-lab/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
