@@ -76,3 +76,11 @@ Statistics are refreshed weekly using GitHub repository data and default-branch 
 
 [View repository activity](https://github.com/burzy1/software-construction-lab/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/software-construction-lab/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
+
+<!-- engineering-quality:begin -->
+## Engineering Quality
+
+[![Engineering Quality](https://github.com/burzy1/software-construction-lab/actions/workflows/engineering-quality.yml/badge.svg?branch=main)](https://github.com/burzy1/software-construction-lab/actions/workflows/engineering-quality.yml)
+
+Pytest and measured XML coverage; Ruff and installed dependency audit are advisory. Coverage includes files discovered by coverage.py; no minimum threshold is enforced. See [quality checks and limitations](docs/QUALITY.md). A green badge indicates the required CI checks passed, not production readiness.
+<!-- engineering-quality:end -->
